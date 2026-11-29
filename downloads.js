@@ -35,6 +35,10 @@ fetch('latest.json', { cache: 'no-cache' })
     document.getElementById('platforms').hidden = false
     document.getElementById('mac-signing').hidden =
       release.macNotarized === true
+    const notes = document.getElementById('latest-notes')
+    notes.querySelector('a').href =
+      `releases.html#${encodeURIComponent(release.tag)}`
+    notes.hidden = false
   })
   .catch(() => {
     status.textContent = 'The download list is temporarily unavailable.'

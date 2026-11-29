@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Browse CodePod release notes and download macOS and Linux installers for earlier versions."
+    />
+    <title>CodePod release history</title>
+    <link rel="icon" href="logo.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <a class="brand" href="./"
+        ><img src="logo.png" alt="" width="36" height="36" /> CodePod</a
+      >
+      <a href="./">Latest download</a>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="title">
+        <div>
+          <h1 id="title">Release history</h1>
+          <p>Read what changed and download a specific version of CodePod.</p>
+        </div>
+      </section>
+      <article class="release" id="v0.1.18">
+      <header class="downloads-header">
+        <h2><a href="#v0.1.18">v0.1.18</a></h2>
+        <p><time datetime="2026-11-29">November 29, 2026</time> · Latest stable</p>
+      </header>
+      <details open>
+        <summary>Release notes</summary>
+        <div class="release-notes"><h3>Project storage and code editing</h3><ul><li><p><strong>Folder-based projects.</strong> The project’s files and folders now define the canvas hierarchy. A single <code>meta.yaml</code> at the project root stores sibling order, node sizes, and other settings. Moving a branch moves its files with it.</p></li><li><p><strong>TypeScript and Python nodes.</strong> Create syntax-highlighted code nodes alongside Markdown notes. Click the file extension in a node’s footer to switch its type while keeping its text.</p></li></ul><p><strong>Upgrading an existing project.</strong> The first time you open a legacy project for editing, CodePod verifies a timestamped backup in <code>.codepod.archive/</code> before converting its files. The migration preserves node contents, hierarchy, order, sizes, and hashtag colors.</p><h3>Canvas and dashboard</h3><ul><li><p><strong>Right-drag to pan.</strong> In Mouse mode, drag with the right button anywhere on the canvas, including over editor and node handles. A stationary right-click opens the CodePod context menu in both Mouse and Trackpad modes, while controls such as date chips retain their own actions.</p></li><li><p><strong>Easier access to node controls.</strong> The subtree fold button and floating toolbar no longer get in each other’s way when they overlap.</p></li><li><p><strong>Last-opened times in Recent folders.</strong> The dashboard shows how long ago each folder was opened. Hover over the timestamp for the exact local date and time. Existing entries gain a timestamp the next time you open them.</p></li></ul><h3>macOS and Safari</h3><ul><li><p><strong>Smoother folder opening.</strong> The macOS folder picker appears over the browser and opens the selected folder in the current tab. The native welcome window now provides a single <strong>Open dashboard in browser</strong> button under the CodePod branding.</p></li><li><p><strong>Icons in Safari Favorites and on the Home Screen.</strong> CodePod now supplies icon formats for both surfaces.</p></li><li><p><strong>Development Dock icon.</strong> Removed the DEV badge from the macOS Dock icon.</p></li></ul></div>
+      </details>
+      <h3>Installers</h3>
+      <ul class="release-installers"><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.18/CodePod-0.1.18-aarch64-apple-darwin.dmg" aria-label="Download CodePod v0.1.18 for macOS Apple Silicon">macOS Apple Silicon</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.18/CodePod-0.1.18-x86_64-apple-darwin.dmg" aria-label="Download CodePod v0.1.18 for macOS Intel">macOS Intel</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.18/CodePod-0.1.18-universal-apple-darwin.dmg" aria-label="Download CodePod v0.1.18 for macOS Universal">macOS Universal</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.18/CodePod-0.1.18-x86_64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.18 for Linux x64">Linux x64</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.18/CodePod-0.1.18-aarch64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.18 for Linux ARM64">Linux ARM64</a></li></ul>
+    </article>
+<article class="release" id="v0.1.17">
+      <header class="downloads-header">
+        <h2><a href="#v0.1.17">v0.1.17</a></h2>
+        <p><time datetime="2026-11-24">November 24, 2026</time></p>
+      </header>
+      <details>
+        <summary>Release notes</summary>
+        <div class="release-notes"><h3>Mobile and remote access</h3><ul><li><p><strong>Read-only workspaces for phones, tablets, and narrow windows.</strong> Pan with one finger, pinch to zoom, and tap a node to open its note. A touch-friendly drawer gives you access to the outline, search, and due dates. Widen a desktop window beyond 760 px to resume editing.</p></li><li><p><strong>Private remote access through Tailscale.</strong> Enable <strong>Allow Tailscale Serve</strong> under <strong>Settings → Network</strong> in the local dashboard, then open the displayed HTTPS URL from another device on your tailnet. Tailscale access rules control who can connect, and CodePod restores Serve on launch when enabled.</p></li><li><p><strong>Faster loads and refreshes.</strong> JavaScript and CSS are compressed in transit, and packaged builds cache versioned assets to reduce repeat downloads.</p></li><li><p><strong>Easier note reading.</strong> The reader focuses the note title when it opens, keeps the Close button reachable by keyboard, and dismisses when you click or tap the canvas outside it.</p></li><li><p><strong>Shared recent folders.</strong> Opening a folder in read-only mode moves it to the top of the recent list on both mobile and desktop dashboards.</p></li></ul><h3>Pinned editors</h3><ul><li><p><strong>Table of contents for pinned notes.</strong> Open the heading list from the top-right control in a pinned editor and click a heading to jump to it. Each pinned editor remembers whether its table of contents was open after refresh.</p></li></ul></div>
+      </details>
+      <h3>Installers</h3>
+      <ul class="release-installers"><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.17/CodePod-0.1.17-aarch64-apple-darwin.dmg" aria-label="Download CodePod v0.1.17 for macOS Apple Silicon">macOS Apple Silicon</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.17/CodePod-0.1.17-x86_64-apple-darwin.dmg" aria-label="Download CodePod v0.1.17 for macOS Intel">macOS Intel</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.17/CodePod-0.1.17-universal-apple-darwin.dmg" aria-label="Download CodePod v0.1.17 for macOS Universal">macOS Universal</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.17/CodePod-0.1.17-x86_64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.17 for Linux x64">Linux x64</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.17/CodePod-0.1.17-aarch64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.17 for Linux ARM64">Linux ARM64</a></li></ul>
+    </article>
+<article class="release" id="v0.1.16">
+      <header class="downloads-header">
+        <h2><a href="#v0.1.16">v0.1.16</a></h2>
+        <p><time datetime="2026-11-21">November 21, 2026</time></p>
+      </header>
+      <details>
+        <summary>Release notes</summary>
+        <div class="release-notes"><h3>Note navigation and scrolling</h3><ul><li><p><strong>Per-node table of contents:</strong> Toggle a compact heading list inside a node’s top-right corner. Click headings to scroll a fixed-height editor or pan the canvas when the note has no scrollbar. Navigation supports rich text, Markdown source, and duplicate heading titles.</p></li><li><p><strong>Scroll capture toggle:</strong> Lock wheel and two-finger trackpad scrolling inside an overflowing fixed-height editor. Unlock it to restore canvas scrolling; pinch-to-zoom remains available.</p></li><li><p><strong>Remembered editor controls:</strong> Scroll lock and table-of-contents visibility are saved per project and node and restored after refresh.</p></li><li><p><strong>Better pinned-note navigation:</strong> Pinned editors restore their scroll positions independently of canvas editors and show clickable sticky heading trails for navigating ancestor sections.</p></li></ul><h3>Clipboard feedback</h3><ul><li><p><strong>Copy confirmation:</strong> Successfully copying a subtree briefly shows a green checkmark and “Subtree copied” in the node toolbar.</p></li><li><p><strong>Clipboard node count:</strong> The bottom toolbar displays the copied or cut subtree’s total node count, synchronized across windows and reloads. The count clears after a successful paste.</p></li></ul><h3>Performance diagnostics</h3><ul><li><p><strong>Typing latency metrics:</strong> The Performance panel shows recent p95 and worst typing latency for canvas and pinned editors, including Markdown source mode. Measurements are collected only while the panel is expanded.</p></li></ul></div>
+      </details>
+      <h3>Installers</h3>
+      <ul class="release-installers"><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.16/CodePod-0.1.16-aarch64-apple-darwin.dmg" aria-label="Download CodePod v0.1.16 for macOS Apple Silicon">macOS Apple Silicon</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.16/CodePod-0.1.16-x86_64-apple-darwin.dmg" aria-label="Download CodePod v0.1.16 for macOS Intel">macOS Intel</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.16/CodePod-0.1.16-universal-apple-darwin.dmg" aria-label="Download CodePod v0.1.16 for macOS Universal">macOS Universal</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.16/CodePod-0.1.16-x86_64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.16 for Linux x64">Linux x64</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.16/CodePod-0.1.16-aarch64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.16 for Linux ARM64">Linux ARM64</a></li></ul>
+    </article>
+<article class="release" id="v0.1.15">
+      <header class="downloads-header">
+        <h2><a href="#v0.1.15">v0.1.15</a></h2>
+        <p><time datetime="2026-11-21">November 21, 2026</time></p>
+      </header>
+      <details>
+        <summary>Release notes</summary>
+        <div class="release-notes"><h3>Editor improvements</h3><ul><li><p><strong>Faster typing in long notes:</strong> Reduced repeated Markdown processing and deferred background checks until typing pauses. Plain-text changes synchronize to pinned editors without rebuilding their contents.</p></li><li><p><strong>Live cursor position:</strong> Canvas and pinned editors show the current line and column while focused. Pinned nodes also gain footer Git status indicators matching canvas nodes.</p></li><li><p><strong>Hashtag colors from the editor:</strong> Change hashtag colors directly from suggestion menus using a palette button beside each hashtag. Colors update project-wide and persist after reload.</p></li></ul><h3>Appearance</h3><ul><li><p><strong>Explicit appearance modes:</strong> Choose Follow device, Use light, or Use dark in Settings → Appearance. Light and dark palettes are saved independently, and existing fixed-theme selections migrate to their matching appearance slot.</p></li></ul></div>
+      </details>
+      <h3>Installers</h3>
+      <ul class="release-installers"><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.15/CodePod-0.1.15-aarch64-apple-darwin.dmg" aria-label="Download CodePod v0.1.15 for macOS Apple Silicon">macOS Apple Silicon</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.15/CodePod-0.1.15-x86_64-apple-darwin.dmg" aria-label="Download CodePod v0.1.15 for macOS Intel">macOS Intel</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.15/CodePod-0.1.15-universal-apple-darwin.dmg" aria-label="Download CodePod v0.1.15 for macOS Universal">macOS Universal</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.15/CodePod-0.1.15-x86_64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.15 for Linux x64">Linux x64</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.15/CodePod-0.1.15-aarch64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.15 for Linux ARM64">Linux ARM64</a></li></ul>
+    </article>
+<article class="release" id="v0.1.14">
+      <header class="downloads-header">
+        <h2><a href="#v0.1.14">v0.1.14</a></h2>
+        <p><time datetime="2026-11-21">November 21, 2026</time></p>
+      </header>
+      <details>
+        <summary>Release notes</summary>
+        <div class="release-notes"><h3>Folder navigation</h3><ul><li><p><strong>Bookmark recent folders:</strong> Bookmark folders from the browser dashboard or native welcome window to keep them in recent history. Bookmarks persist across dashboards and app restarts, with matching highlights in the workspace sidebar. Unbookmark a folder before removing it from recents.</p></li><li><p><strong>Cleaner dashboard controls:</strong> Folder remove buttons appear only when their row is hovered or keyboard-focused in Recent folders and Folder hierarchy. They remain visible on touch-only devices.</p></li></ul><h3>macOS</h3><ul><li><p><strong>Simpler menu bar menu:</strong> The menu bar icon now offers Open in Browser and Quit. Opening uses your default browser, and quitting preserves the save-before-exit behavior. Reopen the native welcome window from the Dock or the CodePod application menu.</p></li></ul><h3>Development</h3><ul><li><p><strong>Clearer development indicators:</strong> Development browser tabs now start with [Dev], including dashboards, maps, and detached minimaps. The development app’s macOS Dock icon also displays a DEV badge.</p></li></ul></div>
+      </details>
+      <h3>Installers</h3>
+      <ul class="release-installers"><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.14/CodePod-0.1.14-aarch64-apple-darwin.dmg" aria-label="Download CodePod v0.1.14 for macOS Apple Silicon">macOS Apple Silicon</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.14/CodePod-0.1.14-x86_64-apple-darwin.dmg" aria-label="Download CodePod v0.1.14 for macOS Intel">macOS Intel</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.14/CodePod-0.1.14-universal-apple-darwin.dmg" aria-label="Download CodePod v0.1.14 for macOS Universal">macOS Universal</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.14/CodePod-0.1.14-x86_64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.14 for Linux x64">Linux x64</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.14/CodePod-0.1.14-aarch64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.14 for Linux ARM64">Linux ARM64</a></li></ul>
+    </article>
+<article class="release" id="v0.1.13">
+      <header class="downloads-header">
+        <h2><a href="#v0.1.13">v0.1.13</a></h2>
+        <p><time datetime="2026-11-20">November 20, 2026</time></p>
+      </header>
+      <details>
+        <summary>Release notes</summary>
+        <div class="release-notes"><h3>Downloads and updates</h3><ul><li><p><strong>Public download publishing:</strong> Release automation now mirrors macOS and Linux installers to public GitHub Releases, verifies their checksums, and updates the download website and stable release feed. macOS builds also support Developer ID signing and notarization in CI.</p></li><li><p><strong>In-app updates:</strong> Settings → About can check for newer stable releases, install compatible packages, and enable optional automatic updates. An Update available label beside Settings provides quick access. Downloads are verified, open workspaces must confirm they are saved before restarting, and connected browser tabs reload afterward. macOS in-app installation requires a signed and notarized release; other releases direct users to manual downloads.</p></li></ul><h3>Development</h3><ul><li><p><strong>Clearly marked development builds:</strong> Development mode displays a Dev badge in the workspace sidebar and welcome screen, adds Dev to the macOS menu bar icon, and uses CodePod Dev in the native window title and Quit menu item.</p></li></ul></div>
+      </details>
+      <h3>Installers</h3>
+      <ul class="release-installers"><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.13/CodePod-0.1.13-aarch64-apple-darwin.dmg" aria-label="Download CodePod v0.1.13 for macOS Apple Silicon">macOS Apple Silicon</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.13/CodePod-0.1.13-x86_64-apple-darwin.dmg" aria-label="Download CodePod v0.1.13 for macOS Intel">macOS Intel</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.13/CodePod-0.1.13-universal-apple-darwin.dmg" aria-label="Download CodePod v0.1.13 for macOS Universal">macOS Universal</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.13/CodePod-0.1.13-x86_64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.13 for Linux x64">Linux x64</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.13/CodePod-0.1.13-aarch64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.13 for Linux ARM64">Linux ARM64</a></li></ul>
+    </article>
+<article class="release" id="v0.1.12">
+      <header class="downloads-header">
+        <h2><a href="#v0.1.12">v0.1.12</a></h2>
+        <p><time datetime="2026-11-20">November 20, 2026</time></p>
+      </header>
+      <details>
+        <summary>Release notes</summary>
+        <div class="release-notes"><h3>Release infrastructure</h3><ul><li><p><strong>Publish release packages before workflow artifacts:</strong> Release assets are uploaded first so GitHub Actions artifact storage quota errors cannot prevent packages from being attached to a release. Workflow artifacts are retained for one day; release downloads are unaffected.</p></li></ul></div>
+      </details>
+      <h3>Installers</h3>
+      <ul class="release-installers"><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.12/CodePod-0.1.12-aarch64-apple-darwin.dmg" aria-label="Download CodePod v0.1.12 for macOS Apple Silicon">macOS Apple Silicon</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.12/CodePod-0.1.12-x86_64-apple-darwin.dmg" aria-label="Download CodePod v0.1.12 for macOS Intel">macOS Intel</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.12/CodePod-0.1.12-universal-apple-darwin.dmg" aria-label="Download CodePod v0.1.12 for macOS Universal">macOS Universal</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.12/CodePod-0.1.12-x86_64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.12 for Linux x64">Linux x64</a></li><li><a class="download" href="https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.12/CodePod-0.1.12-aarch64-unknown-linux-gnu.tar.gz" aria-label="Download CodePod v0.1.12 for Linux ARM64">Linux ARM64</a></li></ul>
+    </article>
+      <footer class="release-footer">
+        <a href="https://github.com/codepod-io/codepod-downloads/releases"
+          >View releases on GitHub</a
+        >
+      </footer>
+    </main>
+  </body>
+</html>
