@@ -1,33 +1,33 @@
 {
-  "tag": "v0.1.18",
-  "version": "0.1.18",
-  "publishedAt": "2026-11-29T01:47:36Z",
+  "tag": "v0.1.19",
+  "version": "0.1.19",
+  "publishedAt": "2026-12-07T23:48:19Z",
   "macNotarized": false,
   "assets": {
     "aarch64-apple-darwin": {
-      "url": "https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.18/CodePod-0.1.18-aarch64-apple-darwin.dmg",
-      "size": 49756690,
-      "sha256": "2f108768f14f62b8a4b53117d4bce71abf5f01a032800d5e9aee2093e2d5cf5a"
+      "url": "https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.19/CodePod-0.1.19-aarch64-apple-darwin.dmg",
+      "size": 50102196,
+      "sha256": "e98b0b450b8ff602944a667632b79ce795f470b5fca6790ce50b71adaaf246df"
     },
     "x86_64-apple-darwin": {
-      "url": "https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.18/CodePod-0.1.18-x86_64-apple-darwin.dmg",
-      "size": 52475861,
-      "sha256": "e9dad51fb4121c43f2a5d5d6f684b10e323296d1ae1113c0bdb042fc3d7c852e"
+      "url": "https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.19/CodePod-0.1.19-x86_64-apple-darwin.dmg",
+      "size": 52792489,
+      "sha256": "b1a5e87564b456c7c518b5ef0c85452fb333bfa2faabf8260f2b1743cbd0507f"
     },
     "universal-apple-darwin": {
-      "url": "https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.18/CodePod-0.1.18-universal-apple-darwin.dmg",
-      "size": 98130199,
-      "sha256": "9080d5c047c176f90d661870266f4537ac6aaf98d59fae6aee6ebe2e514e1221"
+      "url": "https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.19/CodePod-0.1.19-universal-apple-darwin.dmg",
+      "size": 98510038,
+      "sha256": "5daa95cac55cc4597373762084e67a05b5c1d3fb32a10cfc02d747669173d36d"
     },
     "x86_64-unknown-linux-gnu": {
-      "url": "https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.18/CodePod-0.1.18-x86_64-unknown-linux-gnu.tar.gz",
-      "size": 49132194,
-      "sha256": "f0476e7aa0f61efe438fb3dfcd7d97fd593c84e45b7971b9f6244df13a2d616d"
+      "url": "https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.19/CodePod-0.1.19-x86_64-unknown-linux-gnu.tar.gz",
+      "size": 49435711,
+      "sha256": "bf0e44d41f5a6fb2e9f7a4aecd81248abda39b0f73c8c1315e99bc8c44b1f87b"
     },
     "aarch64-unknown-linux-gnu": {
-      "url": "https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.18/CodePod-0.1.18-aarch64-unknown-linux-gnu.tar.gz",
-      "size": 48816895,
-      "sha256": "3be0111a2598529e6d7567e60850572f4bb77b6496239eec642ffe411d0bab38"
+      "url": "https://github.com/codepod-io/codepod-downloads/releases/download/v0.1.19/CodePod-0.1.19-aarch64-unknown-linux-gnu.tar.gz",
+      "size": 49112336,
+      "sha256": "d9ec114997b6f285376b6c15f7b090a6479ec1f78be6eb2632b03d781678d111"
     }
   }
 }
